@@ -32,6 +32,8 @@
   # supports it (595+ ignores the GPU).
   hardware.nvidia.open = lib.mkForce false;
   hardware.nvidia.package = config.boot.kernelPackages.nvidiaPackages.legacy_580;
+  # Headless transcoding server: no need for 32-bit (i686) graphics libraries.
+  hardware.graphics.enable32Bit = lib.mkForce false;
 
   # GPU in containers via CDI: request it with `devices: [nvidia.com/gpu=all]`.
   hardware.nvidia-container-toolkit.enable = true;
