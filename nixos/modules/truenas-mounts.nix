@@ -27,6 +27,7 @@ in {
     wants = ["network-online.target"];
     serviceConfig = {
       Type = "oneshot";
+      RemainAfterExit = true;
       TimeoutStartSec = "infinity";
     };
     script = ''
@@ -46,6 +47,7 @@ in {
         "nofail" # booting never depends on the NAS
         "x-systemd.requires=truenas-nfs-ready.service"
         "x-systemd.after=truenas-nfs-ready.service"
+        "x-systemd.after=netbird.service"
         "x-systemd.mount-timeout=60s"
       ];
     })

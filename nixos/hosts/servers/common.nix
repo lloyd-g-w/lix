@@ -48,6 +48,9 @@ in {
         "1.1.1.1"
         "8.8.8.8"
       ];
+      # Default 15s causes dockerd to exit before slow containers stop,
+      # leaving them holding mounts open during shutdown.
+      shutdown-timeout = 60;
     };
   };
 
