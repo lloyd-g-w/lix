@@ -48,7 +48,7 @@ in {
       443
       33010 # anytype
       30143 # forgejo ssh
-      25580 # creative.mc
+      25565 # mc
       42420 # vintagestory
     ];
     allowedUDPPorts = [
