@@ -54,6 +54,7 @@ in {
     ];
     allowedUDPPorts = [
       3478 # netbird STUN
+      25565 # mc - voice chat simpel voice chat
       33020 # anytype
       2456 # valheim
       51822 # vpn (wireguard)
