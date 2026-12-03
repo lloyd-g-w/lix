@@ -48,11 +48,13 @@ in {
       443
       33010 # anytype
       30143 # forgejo ssh
-      25580 # creative.mc
+      25565 # mc
+      25580 # test.mc
       42420 # vintagestory
     ];
     allowedUDPPorts = [
       3478 # netbird STUN
+      25565 # mc - voice chat simpel voice chat
       33020 # anytype
       2456 # valheim
       51822 # vpn (wireguard)

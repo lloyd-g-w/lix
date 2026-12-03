@@ -28,7 +28,7 @@
       # These override the app's settings UI. The Groq API key isn't here: vicinae
       # stores it separately (enter it in the app).
       providers = {
-        # Dictate with ctrl+space; pasting needs the input server from vicinae's
+        # Dictate with super+space; pasting needs the input server from vicinae's
         # NixOS module (flake.nix, lix.os.sharedModules)
         dictation = {
           preferences = {
@@ -38,7 +38,7 @@
             pauseMedia = false;
             dictationAction = "paste";
           };
-          entrypoints.dictate.shortcut = "ctrl+space";
+          entrypoints.dictate.shortcut = "super+space";
         };
         ai.preferences = {
           providers.groq.type = "groq";

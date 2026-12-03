@@ -37,7 +37,12 @@
     discoverPortal = portal;
     # iscsi.service discovers the portal, then logs in at boot.
     enableAutoLoginOut = true;
-    extraConfig = "node.startup = automatic";
+    extraConfig = ''
+      node.startup = automatic
+      # Queue I/O for 10m across a TrueNAS reboot (default 120s fails writes
+      # and flips ext4 read-only).
+      node.session.timeo.replacement_timeout = 600
+    '';
   };
 
   fileSystems.${mountPoint} = {
