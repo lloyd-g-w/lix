@@ -205,7 +205,7 @@
       removeAttrs
       (fromTOML (builtins.readFile (builtins.fetchurl {
         url = "https://starship.rs/presets/toml/nerd-font-symbols.toml";
-        sha256 = "sha256:1rwcdcffwr7iry1anqfj69phx81ghscaivysl56gpd0gv9s16a9n";
+        sha256 = "sha256:1f28wk6x86zg20pqygw89cnvqqhsg4bcrw1d2xvp5j4h1f8hkasf";
       })))
       ["maven"];
   };
