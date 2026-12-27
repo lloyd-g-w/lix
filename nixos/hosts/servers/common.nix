@@ -38,6 +38,29 @@ in {
     };
   };
 
+  services.earlyoom = {
+    enable = true;
+    freeMemThreshold = 5;
+    freeSwapThreshold = 10;
+    # Linux truncates process names to 15 characters.
+    extraArgs = ["--avoid" "^(sshd|sshd-session|systemd|systemd-journal)$"];
+  };
+
+  zramSwap = {
+    enable = true;
+    algorithm = "zstd";
+    memoryPercent = 50;
+  };
+
+  systemd.settings.Manager = {
+    RuntimeWatchdogSec = "60s";
+    RebootWatchdogSec = "5min";
+  };
+  boot.kernel.sysctl."kernel.panic" = 30;
+
+  # Keep the previous boot available to journalctl -b -1 after a reset.
+  services.journald.settings.Journal.Storage = "persistent";
+
   virtualisation.podman.enable = false;
 
   virtualisation.docker = {
