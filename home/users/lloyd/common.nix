@@ -48,9 +48,9 @@
     grok-cli
 
     # Sec
-    protonvpn-gui
-    protonmail-desktop
+    proton-vpn
     proton-pass
+    protonmail-desktop
 
     # Utils
     nh # Nix helper
