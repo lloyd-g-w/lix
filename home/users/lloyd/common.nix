@@ -49,6 +49,7 @@
 
     # Sec
     proton-vpn
+    proton-vpn-cli
     proton-pass
     protonmail-desktop
 
