@@ -47,6 +47,11 @@
     opencode
     grok-cli
 
+    # Sec
+    protonvpn-gui
+    protonmail-desktop
+    proton-pass
+
     # Utils
     nh # Nix helper
     pkgs.lix.edit
